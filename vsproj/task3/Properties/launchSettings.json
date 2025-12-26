@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "task3": {
+      "commandName": "Project",
+      "commandLineArgs": "values.json tests.json report.json\r\n"
+    }
+  }
+}

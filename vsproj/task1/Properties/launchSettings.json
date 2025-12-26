@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "task1": {
+      "commandName": "Project",
+      "commandLineArgs": "6 3 5 4\r\n"
+    }
+  }
+}
